@@ -65,19 +65,19 @@ class ImpressScreenReader:
         """Processa o slide atual: screenshot → OCR → TTS"""
         print(" Capturando tela...")
         
-        # 1. Tira screenshot
+        # Tira screenshot
         screenshot = self.print_tela()
         if not screenshot:
             return False
         
-        # 2. Extrai texto da imagem
+        #  Extrai texto da imagem
         print(" Extraindo texto...")
         text = self.pega_texto(screenshot)
         
         if text:
             print(f" Texto encontrado: {text[:100]}...")
             
-            # 3. Converte texto em áudio e reproduz
+            # Converte texto em áudio e reproduz
             print(" Convertendo em áudio...")
             self.text_para_speech(text)
             print(" Áudio reproduzido com sucesso")
