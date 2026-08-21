@@ -1,5 +1,5 @@
 
-# Screenshot Speech - Leitor automático de slides em tempo real com conversão de imagem para áudio.
+# Screenshot Speech - Leitor automático de slides.
 
 O **Screenshot Speech** é uma ferramenta desenvolvida para tornar apresentações de slides mais acessíveis e dinâmicas. O programa funciona em segundo plano durante a sua apresentação e atua como um narrador automático: toda vez que você avança para um novo slide, ele captura a tela, lê o conteúdo escrito e reproduz em áudio instantaneamente.
 
